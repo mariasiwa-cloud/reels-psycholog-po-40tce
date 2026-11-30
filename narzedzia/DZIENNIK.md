@@ -49,3 +49,6 @@
 - 2026-11-30 (Rodrigo: „más viral y clickbait”, muzyka nie melancholijna, rolki prosto do czatu) | Środek, nie koniec — tablica odjazdów, wersja viral z prawdziwymi nagraniami (rolka_08_srodek_real, 24 s) przerenderowana z jedynym dozwolonym zdjęciem `maria_siwa_oficjalne.jpg` (karta końcowa) | muzyka: Mixkit „Reaching Out” — Michael Ramir C. (ID 1154, pogodny, 117 BPM), −15,5 LUFS, TP −4 dB | do_publikacji/2026-11-30_srodek-nie-koniec-tablica-viral.mp4. Usunięte stare wersje tablicy z 23.11 (zdjęcia 04/06). rolka_06 i 06b też wskazują już oficjalne zdjęcie.
   Rodrigo: wszystkie rolki dla Marii wysyłać bezpośrednio do czatu (SendUserFile), bo nie znajduje ich w folderze.
 - 2026-11-30 | Rolki 09 v2 (zakładka), 10 (autouzupełnianie), 11 (meno-PAUZA) przerenderowane z `maria_siwa_oficjalne.jpg` zamiast zdjęć 06/07 (te same pliki w do_publikacji/, te same teksty i muzyka) — znowu nadają się do publikacji.
+
+## STOP (Rodrigo, 2026-11-30)
+- Wstrzymać tworzenie rolek dla @psycholog_po_40tce do odwołania. Kurs „Środek, nie koniec” (start 4.12) NIE odbędzie się — nie promować go i nie używać rolek o kursie z do_publikacji/.
