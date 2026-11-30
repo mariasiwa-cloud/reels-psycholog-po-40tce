@@ -78,8 +78,8 @@ def progress_bar(w, frac, dot=True):
 
 
 def photo07(w):
-    ph = Image.open(os.path.join(REPO, "fotos_maria", "07_estudio_fondo_negro_retrato_horizontal.jpg")).convert("RGB")
-    c = ph.crop((440, 0, 1400, 800))  # twarz w całości z zapasem, ramiona; bez rozciągania
+    ph = Image.open(os.path.join(REPO, "fotos_maria", "maria_siwa_oficjalne.jpg")).convert("RGB")
+    c = ph.crop((40, 0, 1000, 800))  # twarz w całości z zapasem, ramiona; bez rozciągania
     h = int(w * c.height / c.width)   # tylko równomierne skalowanie
     c = c.resize((w, h), Image.LANCZOS)
     mask = Image.new("L", (w, h), 0)

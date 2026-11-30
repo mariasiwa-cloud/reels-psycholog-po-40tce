@@ -72,8 +72,8 @@ def ribbon(length, w=74):
 
 def photo07(w):
     # zdjęcie „logo” Marii (studyjne, Rodrigo 24.11: tylko 06 i 07)
-    ph = Image.open(os.path.join(REPO, "fotos_maria", "07_estudio_fondo_negro_retrato_horizontal.jpg")).convert("RGB")
-    c = ph.crop((500, 10, 1240, 900))
+    ph = Image.open(os.path.join(REPO, "fotos_maria", "maria_siwa_oficjalne.jpg")).convert("RGB")
+    c = ph.crop((130, 20, 950, 1006))
     h = int(w * c.height / c.width)  # tylko równomierne skalowanie
     c = c.resize((w, h), Image.LANCZOS)
     mask = Image.new("L", (w, h), 0)

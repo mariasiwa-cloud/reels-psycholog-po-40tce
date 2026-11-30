@@ -137,8 +137,8 @@ def draw_keyboard(im, t, cy, line2="", cursor=True, chips_a=1.0, strike=(0, 0, 0
 
 
 def photo06(w):
-    ph = Image.open(os.path.join(REPO, "fotos_maria", "06_estudio_fondo_negro_blazer_cuerpo.jpg")).convert("RGB")
-    c = ph.crop((0, 0, 1064, 1180))  # od góry: twarz w całości, ręce skrzyżowane
+    ph = Image.open(os.path.join(REPO, "fotos_maria", "maria_siwa_oficjalne.jpg")).convert("RGB")
+    c = ph.crop((0, 20, 1023, 1155))  # od góry: twarz w całości, ręce skrzyżowane
     h = int(w * c.height / c.width)  # tylko równomierne skalowanie
     c = c.resize((w, h), Image.LANCZOS)
     mask = Image.new("L", (w, h), 0)
