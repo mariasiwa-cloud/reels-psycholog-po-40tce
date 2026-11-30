@@ -165,10 +165,10 @@ def prep():
     nl = ["To nie terapia grupowa.", "Objawy z ciała zawsze skonsultuj z lekarzem."]
     S["d_note"] = text_sprite(nl, fit_font(nl, M, 38, 840), INK, gap=1.2, pad=6)
     # karta końcowa
-    ph = Image.open(os.path.join(REPO, "fotos_maria", "04_blusa_morada_fondo_crema.jpg")).convert("RGB")
+    ph = Image.open(os.path.join(REPO, "fotos_maria", "maria_siwa_oficjalne.jpg")).convert("RGB")
     # wycinek z całą twarzą (tylko równomierne skalowanie)
-    crop = ph.crop((70, 180, 70 + 760, 180 + 880))
-    pw, phh = 380, int(380 * 880 / 760)
+    crop = ph.crop((130, 20, 950, 1000))
+    pw, phh = 380, int(380 * 980 / 820)
     crop = crop.resize((pw, phh), Image.LANCZOS)
     mask = Image.new("L", (pw, phh), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, pw - 1, phh - 1), 40, fill=255)

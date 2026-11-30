@@ -37,21 +37,21 @@ BG_DARK = blobs_dark()
 
 
 def photo(w, crop):
-    ph = Image.open(os.path.join(r6.REPO, "fotos_maria", "06_estudio_fondo_negro_blazer_cuerpo.jpg")).convert("RGB")
+    ph = Image.open(os.path.join(r6.REPO, "fotos_maria", "maria_siwa_oficjalne.jpg")).convert("RGB")
     c = ph.crop(crop)
     h = int(w * c.height / c.width)  # tylko równomierne skalowanie
     c = c.resize((w, h), Image.LANCZOS)
     mask = Image.new("L", (w, h), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), 44, fill=255)
-    fr, fm = card_sprite(w, h, r=44, fill=(20, 20, 24), shadow=(0, 0, 0, 90))
+    fr, fm = card_sprite(w, h, r=44, fill=(240, 234, 224), shadow=(0, 0, 0, 90))
     fr.paste(c, (fm, fm), mask)
     return fr
 
 
 def prep():
     r6.prep()
-    Q["ph_big"] = photo(480, (150, 40, 930, 900))
-    Q["ph_end"] = photo(330, (150, 40, 930, 900))
+    Q["ph_big"] = photo(480, (130, 20, 950, 1000))
+    Q["ph_end"] = photo(330, (130, 20, 950, 1000))
     hk = ["Menopauza =", "stacja końcowa?"]
     Q["hook"] = text_sprite([[("Menopauza =", WHITE)], [("stacja końcowa?", YEL)]], fit_font(hk, XB, 104, 860),
                             WHITE, gap=1.04, pad=8)
