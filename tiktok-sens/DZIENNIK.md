@@ -87,3 +87,8 @@
   zdjęcia 01–09 usunięte z repozytorium. Reuse rolek Marii tylko bez zdjęcia albo z tym zdjęciem.
 - Rodrigo sam wrzuca na TikToka nowy film o ADHD — Claude przygotował mu opis (w rozmowie). Przy analizie w przyszłym
   tygodniu uwzględnić ten film i nie powtarzać jego tematu.
+
+## 2026-12-01 — reel warsztatów dla par z ADHD
+- Rodrigo chce dziś na TikToku reel warsztatów „Relacja, gdy jedno z Was ma ADHD” (9 i 16.12, Natalia Kuta). Pliku nie ma
+  w repo ani w PostSyncer (reel był na IG @senswroclaw, 339 wyśw. wg rejestru IG). Limit PostSyncer 20/20 do 19.12 →
+  Rodrigo wrzuca sam z aplikacji TikTok; Claude przygotował opis po polsku (w rozmowie). Kurs „Środek, nie koniec” odwołany 30.11.

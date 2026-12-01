@@ -96,6 +96,14 @@ Konektor Metricool w Claude należy do konta Marii (Instagram „psycholog po 40
 Opis po polsku: hak w 1. linii, 2–4 krótkie linie, jedno pytanie albo jedno CTA, 3–5 hashtagów bez polskich znaków.
 Teksty tygodnia: `TEKSTY_RRRR-MM-DD.md` (dzień, godzina, plik, opis, id posta w PostSyncer).
 
+## AKTUALNE (Rodrigo, 30.11–1.12.2026) — nadrzędne wobec sekcji poniżej
+- Kurs „Środek, nie koniec” ODWOŁANY (30.11): nie promować go i nie używać żadnych rolek o kursie z `do_publikacji/`.
+  Rolki dla @psycholog_po_40tce wstrzymane do odwołania.
+- Warsztaty dla par „Relacja, gdy jedno z Was ma ADHD” (Natalia Kuta, 9 i 16 grudnia 2026, 18:00–20:00, SENS, zapisy
+  sens.reservepro.app, 4–6 par) — zatwierdzone do promocji (Rodrigo 1.12; jego reel wrzuca sam na TikToka).
+- PostSyncer: limit 20/20 w cyklu 19.11–18.12 wyczerpany (27.11) — do 19.12 nic nie da się zaplanować; filmy oddać
+  Rodrigowi do ręcznego wrzucenia (plik + opis + sekunda okładki).
+
 ## Reuse z Instagrama Marii i zdjęcia (Rodrigo, 23.11.2026)
 - Rolka dnia dla @psycholog_po_40tce o kursie „Środek, nie koniec” (start piątek 4 grudnia 2026) ma być spokojna i
   nadaje się do ponownego użycia w SENS. Przed zrobieniem filmów TikTok sprawdź `do_publikacji/` (najnowsze pliki):
